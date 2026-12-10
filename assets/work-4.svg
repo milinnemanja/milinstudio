@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <defs>
+    <linearGradient id="monoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#222326"/>
+      <stop offset="55%" stop-color="#141517"/>
+      <stop offset="100%" stop-color="#0b0c0d"/>
+    </linearGradient>
+    <linearGradient id="tableTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#282a2e"/>
+      <stop offset="100%" stop-color="#111214"/>
+    </linearGradient>
+    <linearGradient id="productCardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5e7eb"/>
+      <stop offset="100%" stop-color="#b8bcc4"/>
+    </linearGradient>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <!-- Studio Backdrop -->
+  <rect width="1280" height="800" fill="url(#monoBg)"/>
+
+  <!-- Brushed Surface -->
+  <rect x="0" y="620" width="1280" height="180" fill="url(#tableTop)"/>
+  <line x1="0" y1="620" x2="1280" y2="620" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+
+  <!-- Shadows -->
+  <ellipse cx="550" cy="672" rx="340" ry="26" fill="#000000" opacity="0.65" filter="url(#drop)"/>
+  <ellipse cx="998" cy="680" rx="110" ry="20" fill="#000000" opacity="0.7" filter="url(#drop)"/>
+
+  <!-- Desktop Monitor Stand -->
+  <rect x="498" y="556" width="104" height="104" fill="#1b1c1f"/>
+  <rect x="454" y="654" width="192" height="14" rx="4" fill="#2c2e33"/>
+
+  <!-- Desktop Display Chassis -->
+  <rect x="160" y="102" width="780" height="466" rx="14" fill="#0f1012" stroke="#373a40" stroke-width="3"/>
+
+  <!-- Desktop Storefront UI (Swiss Grid Monochrome Luxury E-Commerce) -->
+  <rect x="176" y="118" width="748" height="434" rx="4" fill="#f5f5f3"/>
+
+  <!-- Storefront Header -->
+  <line x1="176" y1="162" x2="924" y2="162" stroke="#111111" stroke-width="1.2"/>
+  <text x="200" y="146" fill="#0a0a0a" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="15" letter-spacing="3">MONOLITH</text>
+  <text x="550" y="145" text-anchor="middle" fill="#444444" font-family="Roboto, Arial, sans-serif" font-weight="700" font-size="9.5" letter-spacing="2">OBJECTS   APPAREL   ARCHIVE</text>
+  <rect x="838" y="130" width="66" height="22" rx="11" fill="#0a0a0a"/>
+  <text x="871" y="144" text-anchor="middle" fill="#ffffff" font-family="Roboto, Arial, sans-serif" font-weight="700" font-size="8.5" letter-spacing="1">BAG (2)</text>
+
+  <!-- Storefront Editorial Split -->
+  <line x1="560" y1="162" x2="560" y2="552" stroke="#111111" stroke-width="1.2"/>
+
+  <!-- Left Hero Column -->
+  <text x="202" y="216" fill="#666666" font-family="Roboto, Arial, sans-serif" font-weight="700" font-size="10" letter-spacing="2.5">COLLECTION 04 // 2026</text>
+  <text x="202" y="276" fill="#0a0a0a" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="48" letter-spacing="-1.5">FORM &amp;</text>
+  <text x="202" y="324" fill="#0a0a0a" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="48" letter-spacing="-1.5">FUNCTION</text>
+  <text x="202" y="362" fill="#4b4b4b" font-family="Roboto, Arial, sans-serif" font-weight="400" font-size="12">Architectural goods engineered with raw aluminum</text>
+  <text x="202" y="380" fill="#4b4b4b" font-family="Roboto, Arial, sans-serif" font-weight="400" font-size="12">and tactile matte finishes for modern spaces.</text>
+
+  <rect x="202" y="416" width="150" height="38" rx="19" fill="#0a0a0a"/>
+  <text x="277" y="439" text-anchor="middle" fill="#ffffff" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="10" letter-spacing="1.5">SHOP COLLECTION</text>
+
+  <!-- Bottom mini stats -->
+  <line x1="176" y1="496" x2="560" y2="496" stroke="#111111" stroke-width="1"/>
+  <text x="202" y="528" fill="#0a0a0a" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="11" letter-spacing="1">01 / AUDIO</text>
+  <text x="330" y="528" fill="#0a0a0a" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="11" letter-spacing="1">02 / LIGHTING</text>
+  <text x="462" y="528" fill="#0a0a0a" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="11" letter-spacing="1">03 / DESK</text>
+
+  <!-- Right Product Showcase Column -->
+  <rect x="582" y="184" width="320" height="260" fill="url(#productCardGrad)"/>
+  <!-- Architectural Lamp/Speaker Geometric Object -->
+  <rect x="698" y="232" width="88" height="160" rx="4" fill="#18191b"/>
+  <circle cx="742" cy="276" r="24" fill="#2d2f34" stroke="#45484f" stroke-width="2"/>
+  <circle cx="742" cy="276" r="8" fill="#0c0c0d"/>
+  <rect x="716" y="324" width="52" height="5" rx="2.5" fill="#4a4d55"/>
+  <rect x="716" y="338" width="52" height="5" rx="2.5" fill="#4a4d55"/>
+  <rect x="716" y="352" width="52" height="5" rx="2.5" fill="#4a4d55"/>
+
+  <text x="582" y="476" fill="#0a0a0a" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="14" letter-spacing="0.8">MONO-01 STUDIO MONITOR</text>
+  <text x="902" y="476" text-anchor="end" fill="#0a0a0a" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="14">$640</text>
+  <text x="582" y="498" fill="#666666" font-family="Roboto, Arial, sans-serif" font-weight="500" font-size="10.5">ANODIZED MATTE BLACK / IN STOCK</text>
+
+  <!-- Matching Smartphone Mockup on Right -->
+  <rect x="902" y="274" width="194" height="396" rx="28" fill="#0b0c0e" stroke="#41444c" stroke-width="3"/>
+  <rect x="914" y="288" width="170" height="368" rx="18" fill="#101114"/>
+  <!-- Dynamic island -->
+  <rect x="974" y="298" width="50" height="10" rx="5" fill="#000000"/>
+
+  <!-- Mobile UI -->
+  <text x="930" y="334" fill="#ffffff" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="11" letter-spacing="2">MONOLITH</text>
+  <rect x="930" y="350" width="138" height="136" rx="8" fill="#1e2024"/>
+  <rect x="978" y="376" width="42" height="82" rx="3" fill="#e5e7eb"/>
+  <circle cx="999" cy="402" r="11" fill="#141517"/>
+  <text x="930" y="514" fill="#ffffff" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="13">MONO-01</text>
+  <text x="1068" y="514" text-anchor="end" fill="#a1a1aa" font-family="Roboto, Arial, sans-serif" font-weight="700" font-size="12">$640</text>
+  <text x="930" y="534" fill="#71717a" font-family="Roboto, Arial, sans-serif" font-weight="400" font-size="9.5">Headless Stripe Checkout</text>
+  <rect x="930" y="560" width="138" height="36" rx="18" fill="#ffffff"/>
+  <text x="999" y="582" text-anchor="middle" fill="#000000" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="9.5" letter-spacing="1.2">INSTANT BUY</text>
+</svg>

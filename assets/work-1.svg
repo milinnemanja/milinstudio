@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <defs>
+    <!-- Studio wall gradient -->
+    <linearGradient id="wallBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b8e93"/>
+      <stop offset="48%" stop-color="#696c71"/>
+      <stop offset="100%" stop-color="#4e5156"/>
+    </linearGradient>
+
+    <!-- Plinth light surface -->
+    <linearGradient id="plinthTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eceef0"/>
+      <stop offset="100%" stop-color="#cfd3d8"/>
+    </linearGradient>
+    <linearGradient id="plinthFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111214"/>
+      <stop offset="100%" stop-color="#050506"/>
+    </linearGradient>
+
+    <!-- Laptop chassis -->
+    <linearGradient id="chassisBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#303238"/>
+      <stop offset="50%" stop-color="#1a1b1f"/>
+      <stop offset="100%" stop-color="#0d0e11"/>
+    </linearGradient>
+    <linearGradient id="chassisEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5c606a"/>
+      <stop offset="40%" stop-color="#2c2e34"/>
+      <stop offset="100%" stop-color="#494c54"/>
+    </linearGradient>
+
+    <!-- Screen electric violet glow -->
+    <radialGradient id="violetCore" cx="50%" cy="54%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="16%" stop-color="#b4a0ff" stop-opacity="0.92"/>
+      <stop offset="42%" stop-color="#6246ea" stop-opacity="0.65"/>
+      <stop offset="72%" stop-color="#1d1148" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#06060b" stop-opacity="1"/>
+    </radialGradient>
+
+    <linearGradient id="beamLeft" x1="0%" y1="30%" x2="100%" y2="55%">
+      <stop offset="0%" stop-color="#4e35e8" stop-opacity="0.2"/>
+      <stop offset="55%" stop-color="#9e8cff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+
+    <linearGradient id="beamRight" x1="100%" y1="30%" x2="0%" y2="55%">
+      <stop offset="0%" stop-color="#4e35e8" stop-opacity="0.2"/>
+      <stop offset="55%" stop-color="#9e8cff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+
+    <filter id="glowStrong" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+
+    <clipPath id="screenClip">
+      <polygon points="392,74 888,108 874,504 398,468"/>
+    </clipPath>
+  </defs>
+
+  <!-- Studio backdrop -->
+  <rect width="1280" height="800" fill="url(#wallBg)"/>
+  <ellipse cx="320" cy="240" rx="520" ry="380" fill="#a2a6ac" opacity="0.25"/>
+
+  <!-- Architectural Plinth -->
+  <polygon points="0,720 1280,500 1280,800 0,800" fill="url(#plinthTop)"/>
+  <polygon points="240,655 960,800 240,800" fill="url(#plinthFront)"/>
+  <polygon points="0,720 240,655 240,800 0,800" fill="#18191c"/>
+
+  <!-- Ground Contact Shadow -->
+  <polygon points="168,615 588,530 922,630 508,712" fill="#000000" opacity="0.55" filter="url(#softShadow)"/>
+
+  <!-- Laptop Base / Keyboard Deck -->
+  <polygon points="154,590 400,486 882,526 672,658" fill="url(#chassisBody)"/>
+  <!-- Front metallic lip -->
+  <polygon points="154,590 672,658 672,676 154,606" fill="url(#chassisEdge)"/>
+  <polygon points="672,658 882,526 882,542 672,676" fill="#23252a"/>
+  <!-- Recessed thumb notch -->
+  <polygon points="366,618 456,630 456,637 366,625" fill="#101114"/>
+
+  <!-- Subtle Keyboard Grid on Deck -->
+  <g fill="#0c0d10" opacity="0.88">
+    <polygon points="374,512 752,544 656,608 274,570"/>
+  </g>
+  <g stroke="#2a2d34" stroke-width="1.5" opacity="0.55">
+    <line x1="354" y1="523" x2="732" y2="556"/>
+    <line x1="334" y1="535" x2="710" y2="569"/>
+    <line x1="314" y1="547" x2="688" y2="582"/>
+    <line x1="294" y1="559" x2="668" y2="595"/>
+  </g>
+  <!-- Trackpad -->
+  <polygon points="354,592 522,612 478,638 308,616" fill="#202227" stroke="#343740" stroke-width="1.2"/>
+
+  <!-- Laptop Display Lid Outer Bezel -->
+  <polygon points="376,56 906,94 890,524 384,484" fill="#0e0f13" stroke="#393c44" stroke-width="2.5"/>
+
+  <!-- Display Screen Artwork -->
+  <g clip-path="url(#screenClip)">
+    <rect x="380" y="60" width="520" height="460" fill="#06060b"/>
+    <rect x="380" y="60" width="520" height="460" fill="url(#violetCore)"/>
+
+    <!-- Radial Speed Rays -->
+    <g stroke="#8e78ff" stroke-opacity="0.35" stroke-width="1.6">
+      <line x1="636" y1="296" x2="380" y2="90"/>
+      <line x1="636" y1="296" x2="460" y2="60"/>
+      <line x1="636" y1="296" x2="550" y2="60"/>
+      <line x1="636" y1="296" x2="640" y2="60"/>
+      <line x1="636" y1="296" x2="740" y2="70"/>
+      <line x1="636" y1="296" x2="860" y2="90"/>
+      <line x1="636" y1="296" x2="900" y2="200"/>
+      <line x1="636" y1="296" x2="900" y2="390"/>
+      <line x1="636" y1="296" x2="820" y2="510"/>
+      <line x1="636" y1="296" x2="690" y2="510"/>
+      <line x1="636" y1="296" x2="560" y2="510"/>
+      <line x1="636" y1="296" x2="430" y2="490"/>
+      <line x1="636" y1="296" x2="380" y2="370"/>
+      <line x1="636" y1="296" x2="380" y2="230"/>
+    </g>
+
+    <!-- Energy Streams converging at center -->
+    <path d="M384,218 C470,256 540,264 624,294 C548,302 464,316 386,348 Z" fill="url(#beamLeft)" filter="url(#glowStrong)" opacity="0.88"/>
+    <path d="M892,250 C802,282 730,278 648,296 C726,312 806,332 886,374 Z" fill="url(#beamRight)" filter="url(#glowStrong)" opacity="0.88"/>
+
+    <!-- Center Nova Flare -->
+    <circle cx="636" cy="296" r="46" fill="#ffffff" opacity="0.45" filter="url(#glowStrong)"/>
+    <circle cx="636" cy="296" r="18" fill="#ffffff"/>
+
+    <!-- Futuristic UI Header & Chrome inside Laptop -->
+    <g transform="matrix(1, 0.068, -0.02, 1, 0, 0)">
+      <text x="642" y="138" text-anchor="middle" fill="#e8e2ff" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="44" letter-spacing="4" opacity="0.94">VORTEX</text>
+      <text x="642" y="160" text-anchor="middle" fill="#a898ff" font-family="Roboto, Arial, sans-serif" font-weight="700" font-size="10" letter-spacing="4.5">NEXT-GEN WEB ARCHITECTURE // 2026</text>
+
+      <!-- Bottom UI pills -->
+      <rect x="526" y="406" width="84" height="22" rx="11" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>
+      <text x="568" y="421" text-anchor="middle" fill="#ffffff" font-family="Roboto, Arial, sans-serif" font-weight="700" font-size="8.5" letter-spacing="1.2">EXPLORE</text>
+
+      <rect x="624" y="406" width="110" height="22" rx="11" fill="#ffffff"/>
+      <text x="679" y="421" text-anchor="middle" fill="#090910" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="8.5" letter-spacing="1.2">LAUNCH APP</text>
+    </g>
+
+    <!-- Subtle screen glass reflection -->
+    <polygon points="392,74 630,90 480,475 398,468" fill="#ffffff" opacity="0.04"/>
+  </g>
+
+  <!-- Hinge shadow -->
+  <polygon points="402,482 882,520 878,530 400,492" fill="#060608"/>
+</svg>

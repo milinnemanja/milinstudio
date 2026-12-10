@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 820" width="1920" height="820">
+  <defs>
+    <!-- Concrete Wall Texture -->
+    <filter id="concreteGrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="4" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft">
+        <feFuncA type="linear" slope="0.16"/>
+      </feComponentTransfer>
+      <feBlend mode="multiply" in="SourceGraphic" in2="soft"/>
+    </filter>
+
+    <linearGradient id="wallBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b8d90"/>
+      <stop offset="50%" stop-color="#76787b"/>
+      <stop offset="100%" stop-color="#5d5f62"/>
+    </linearGradient>
+
+    <!-- Paper sheen & crease lighting -->
+    <linearGradient id="paperBase" x1="0%" y1="0%" x2="100%" y2="90%">
+      <stop offset="0%" stop-color="#d2d4d6"/>
+      <stop offset="32%" stop-color="#e3e4e6"/>
+      <stop offset="58%" stop-color="#f4f5f6"/>
+      <stop offset="76%" stop-color="#c9cbce"/>
+      <stop offset="100%" stop-color="#b9bcbf"/>
+    </linearGradient>
+
+    <linearGradient id="paperCrease" x1="25%" y1="15%" x2="78%" y2="85%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="46%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="52%" stop-color="#000000" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="cobaltPoster" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b5ed7"/>
+      <stop offset="55%" stop-color="#094db5"/>
+      <stop offset="100%" stop-color="#063987"/>
+    </linearGradient>
+
+    <linearGradient id="orangePoster" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ea4810"/>
+      <stop offset="65%" stop-color="#c83508"/>
+      <stop offset="100%" stop-color="#8e2304"/>
+    </linearGradient>
+
+    <filter id="posterShadow" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Raw Concrete Wall Base -->
+  <rect width="1920" height="820" fill="url(#wallBase)" filter="url(#concreteGrain)"/>
+
+  <!-- Subtle Concrete Form Tie Holes & Panel Seams -->
+  <g stroke="#505255" stroke-width="1.5" opacity="0.35">
+    <line x1="320" y1="0" x2="320" y2="820"/>
+    <line x1="960" y1="0" x2="960" y2="820"/>
+    <line x1="1600" y1="0" x2="1600" y2="820"/>
+  </g>
+  <g fill="#45474a" opacity="0.45">
+    <circle cx="292" cy="180" r="6"/>
+    <circle cx="292" cy="640" r="6"/>
+    <circle cx="1572" cy="180" r="6"/>
+    <circle cx="1572" cy="640" r="6"/>
+  </g>
+
+  <!-- Left Cobalt-Blue Wheatpaste Poster Strip -->
+  <g filter="url(#posterShadow)">
+    <polygon points="0,78 232,84 208,772 0,764" fill="url(#cobaltPoster)"/>
+    <text x="48" y="158" fill="#061630" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="30" letter-spacing="-0.5">MILIN</text>
+    <text x="48" y="192" fill="#061630" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="30" letter-spacing="-0.5">STUDIO</text>
+    <text x="48" y="226" fill="#061630" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="30" letter-spacing="-0.5">SISTEM</text>
+    <g fill="#041b40" font-family="Roboto, Arial, sans-serif" font-style="italic" font-weight="500" font-size="18" opacity="0.8">
+      <text x="48" y="302">Čist HTML5</text>
+      <text x="48" y="328">Moderan CSS3</text>
+      <text x="48" y="392">Brz JS Kod</text>
+      <text x="48" y="418">Bez Viška</text>
+      <text x="48" y="484">99 Brzina</text>
+      <text x="48" y="510">Core Vitals</text>
+    </g>
+  </g>
+
+  <!-- Right Burnt-Orange & Black Geometric Poster Strip -->
+  <g filter="url(#posterShadow)">
+    <polygon points="1640,42 1920,56 1920,760 1618,744" fill="#0d0e10"/>
+    <polygon points="1640,42 1920,56 1920,580 1626,564" fill="url(#orangePoster)"/>
+    <!-- Bold Cobalt Arc Accent -->
+    <path d="M1648,260 C1720,90 1850,40 1920,120" fill="none" stroke="#0b5ed7" stroke-width="24" opacity="0.9"/>
+    <!-- Giant Geometric M -->
+    <text x="1710" y="516" fill="#f1f1f1" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="290" letter-spacing="-10">M</text>
+    <polygon points="1622,744 1765,556 1920,760" fill="#0a0a0c"/>
+  </g>
+
+  <!-- Torn Paper Edge Underlay behind Center Poster -->
+  <polygon points="366,68 1538,54 1564,148 1506,170 1510,766 364,772 378,240" fill="#efefef" opacity="0.72"/>
+
+  <!-- Center Hero Wheatpaste Poster -->
+  <g filter="url(#posterShadow)">
+    <polygon points="396,68 1504,64 1500,764 388,768" fill="url(#paperBase)"/>
+
+    <!-- Diagonal Paper Crease Reflections -->
+    <polygon points="396,68 1504,64 1500,764 388,768" fill="url(#paperCrease)"/>
+    <path d="M980,66 L1320,764" stroke="#ffffff" stroke-width="3" opacity="0.35"/>
+    <path d="M1120,66 L760,766" stroke="#000000" stroke-width="2" opacity="0.1"/>
+    <path d="M392,580 Q950,510 1500,710" fill="none" stroke="#000000" stroke-width="2.5" opacity="0.14"/>
+
+    <!-- Giant Bold Condensed Editorial Headline -->
+    <g fill="#121315" font-family="Roboto, Arial, sans-serif" font-weight="900" letter-spacing="-4" transform="translate(442, 0) scale(0.75, 1.06)">
+      <text x="0" y="270" font-size="182">SNAŽAN</text>
+      <text x="0" y="468" font-size="182">MODERAN</text>
+      <text x="0" y="666" font-size="182">WEB KOD</text>
+    </g>
+
+    <!-- Right-side Swiss Poster Specs Column -->
+    <g fill="#151618" font-family="Roboto, Arial, sans-serif">
+      <text x="1286" y="142" font-weight="900" font-size="34" letter-spacing="-0.8">MILIN</text>
+      <text x="1286" y="176" font-weight="900" font-size="34" letter-spacing="-0.8">STUDIO</text>
+      <text x="1286" y="210" font-weight="900" font-size="34" letter-spacing="-0.8">WEB RAZVOJ</text>
+
+      <g font-style="italic" font-weight="500" font-size="19" fill="#232528">
+        <text x="1286" y="286">Prilagođen Kod</text>
+        <text x="1286" y="312">Arhitektura</text>
+        <text x="1286" y="344">-</text>
+        <text x="1286" y="378">Responzivan UI</text>
+        <text x="1286" y="404">Dizajn Sistemi</text>
+        <text x="1286" y="436">-</text>
+        <text x="1286" y="470">98+ Lighthouse</text>
+        <text x="1286" y="496">Performanse</text>
+        <text x="1286" y="528">-</text>
+        <text x="1286" y="562">Interaktivne</text>
+        <text x="1286" y="588">Web Aplikacije</text>
+        <text x="1286" y="620">-</text>
+        <text x="1286" y="654">Android i iOS</text>
+        <text x="1286" y="680">Kompatibilnost</text>
+      </g>
+    </g>
+  </g>
+</svg>
