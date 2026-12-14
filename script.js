@@ -1,5 +1,5 @@
 /* ==========================================================================
-   MILIN STUDIO — Vanilla JavaScript (Serbian)
+   STUDIOMILIN — Vanilla JavaScript (Serbian)
    Live Clock, Circle-Only Cursor, Nav Overlay, Parallax, Accordions, Modals
    ========================================================================== */
 
@@ -27,7 +27,7 @@
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* ------------------------------------------------------------------------
-     1b. Full-Width Hero & Footer Wordmark Scaling (MILINSTUDIO)
+     1b. Full-Width Hero & Footer Wordmark Scaling (STUDIOMILIN)
      ------------------------------------------------------------------------ */
   const heroTitleEl = document.getElementById("heroTitle");
   const footerLogoEl = document.getElementById("footerLogo");
@@ -294,19 +294,21 @@
 
   /* Project Showcase Data (Serbian) */
   const PROJECTS = {
-    vortex: {
-      title: "VORTEX LABS",
-      category: "WEB APLIKACIJA",
+    harmonija: {
+      title: "APARTMAN LUX HARMONIJA",
+      category: "WEBSITE DESIGN",
       year: "2026",
-      image: "assets/work-1.svg",
-      desc: "Interaktivna web platforma nove generacije izrađena za Vortex Labs. Napravljena sa čistim tamnim interfejsom bez suvišnog koda, prilagođenim svetlosnim efektima i trenutnim učitavanjem.",
-      tags: ["HTML5 / CSS3", "ČIST JS", "WEB ARHITEKTURA", "99 LIGHTHOUSE"]
+      image: "assets/apartman-lux-harmonija.jpg",
+      url: "istaknuti-radovi/apartmanluxharmonijazrenjanin/index.html",
+      desc: "Moderan i elegantan web sajt izrađen za Apartman Lux Harmonija u Zrenjaninu. Obuhvata prezentaciju prostora po sobama, galeriju, sadržaje, kućni red, lokaciju i brze informacije za rezervaciju sa potpunom responzivnošću za mobilne uređaje.",
+      tags: ["WEBSITE DESIGN", "HTML5 / CSS3", "RESPONZIVNI DIZAJN", "GALERIJA I REZERVACIJA"]
     },
     positive: {
       title: "POSITIVE ENERGY",
       category: "BRENDING I WEB RAZVOJ",
       year: "2025",
       image: "assets/work-2.jpg",
+      url: "",
       desc: "Digitalna prezentacija visokog kontrasta za smeli kreativni brend. Spaja upečatljivu tipografiju, prilagođenu mrežu rasporeda i besprekornu prilagođenost za Android i iOS telefone.",
       tags: ["UI / UX DIZAJN", "PRILAGOĐEN KOD", "BREND SISTEM", "INTERAKTIVNI POKRET"]
     },
@@ -315,6 +317,7 @@
       category: "SAAS INŽENJERING",
       year: "2025",
       image: "assets/work-3.svg",
+      url: "",
       desc: "Finansijska analitička kontrolna tabla u realnom vremenu za brze timove. Sadrži trenutno filtriranje podataka, ergonomski tamni režim i modularnu API integraciju.",
       tags: ["SAAS TABLA", "FRONTEND ARHITEKTURA", "API INTEGRACIJA", "PERFORMANSE"]
     },
@@ -323,6 +326,7 @@
       category: "E-COMMERCE PLATFORMA",
       year: "2024",
       image: "assets/work-4.svg",
+      url: "",
       desc: "Minimalistička headless online prodavnica prilagođena arhitektonskim proizvodima. Ostvarila je 42% veću mobilnu konverziju kroz brzinu i vrhunsku preglednost.",
       tags: ["HEADLESS PRODAVNICA", "STRIPE PLAĆANJE", "MOBILE FIRST", "TEHNIČKI SEO"]
     }
@@ -334,6 +338,7 @@
   const modalProjectYear = document.getElementById("modalProjectYear");
   const modalProjectDesc = document.getElementById("modalProjectDesc");
   const modalProjectTags = document.getElementById("modalProjectTags");
+  const modalViewDesignBtn = document.getElementById("modalViewDesignBtn");
 
   function showProject(key) {
     const data = PROJECTS[key];
@@ -347,6 +352,17 @@
     modalProjectTags.innerHTML = data.tags
       .map((tag) => `<span class="modal-tag">${tag}</span>`)
       .join("");
+
+    if (modalViewDesignBtn) {
+      if (data.url) {
+        modalViewDesignBtn.href = data.url;
+        modalViewDesignBtn.dataset.hasUrl = "true";
+      } else {
+        modalViewDesignBtn.href = "#";
+        modalViewDesignBtn.dataset.hasUrl = "false";
+      }
+    }
+
     openModal(projectModal);
   }
 
@@ -365,14 +381,19 @@
   document.getElementById("headerMailBtn")?.addEventListener("click", () => openModal(contactModal));
   document.getElementById("contactNowBtn")?.addEventListener("click", () => openModal(contactModal));
   document.getElementById("studioProfileBtn")?.addEventListener("click", () => openModal(profileModal));
-  document.getElementById("modalStartSimilarBtn")?.addEventListener("click", () => openModal(contactModal));
+  modalViewDesignBtn?.addEventListener("click", (e) => {
+    if (modalViewDesignBtn.dataset.hasUrl !== "true") {
+      e.preventDefault();
+      openModal(contactModal);
+    }
+  });
   document.getElementById("profileToContactBtn")?.addEventListener("click", () => openModal(contactModal));
 
   /* Download Studio Brief (.txt summary in Serbian) */
   document.getElementById("downloadBriefBtn")?.addEventListener("click", () => {
     const briefText = [
-      "MILIN STUDIO — PROFESIONALNI WEB RAZVOJ",
-      "========================================",
+      "STUDIOMILIN — PROFESIONALNI WEB RAZVOJ",
+      "======================================",
       "",
       "KLJUČNE USLUGE:",
       "1. Prilagođen web razvoj (HTML5, CSS3, JavaScript, React, Next.js)",
@@ -382,7 +403,7 @@
       "5. Fluidne animacije i potpuna Android i iOS kompatibilnost",
       "",
       "KONTAKT:",
-      "Email: hello@milinstudio.com",
+      "Email: hello@studiomilin.com",
       "Status: Dostupni za nove projekte"
     ].join("\n");
 
@@ -390,7 +411,7 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "MILIN-STUDIO-Profil.txt";
+    a.download = "STUDIOMILIN-Profil.txt";
     document.body.appendChild(a);
     a.click();
     a.remove();
@@ -404,14 +425,14 @@
 
   copyEmailBtn?.addEventListener("click", async () => {
     try {
-      await navigator.clipboard.writeText("hello@milinstudio.com");
-      copyEmailBtn.textContent = "KOPIRANO: HELLO@MILINSTUDIO.COM";
+      await navigator.clipboard.writeText("hello@studiomilin.com");
+      copyEmailBtn.textContent = "KOPIRANO: HELLO@STUDIOMILIN.COM";
       setTimeout(() => {
         copyEmailBtn.textContent = "KOPIRAJ EMAIL";
       }, 2600);
     } catch {
       if (formStatus) {
-        formStatus.textContent = "Email: hello@milinstudio.com";
+        formStatus.textContent = "Email: hello@studiomilin.com";
       }
     }
   });
@@ -421,7 +442,7 @@
     const nameInput = document.getElementById("clientName");
     const senderName = nameInput?.value.trim() || "poštovani";
     if (formStatus) {
-      formStatus.textContent = `Hvala, ${senderName}! Vaša poruka je primljena — MILIN STUDIO će vam odgovoriti u roku od 24 sata.`;
+      formStatus.textContent = `Hvala, ${senderName}! Vaša poruka je primljena — STUDIOMILIN će vam odgovoriti u roku od 24 sata.`;
     }
     contactForm.reset();
   });

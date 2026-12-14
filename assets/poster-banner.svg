@@ -68,8 +68,8 @@
   <!-- Left Cobalt-Blue Wheatpaste Poster Strip -->
   <g filter="url(#posterShadow)">
     <polygon points="0,78 232,84 208,772 0,764" fill="url(#cobaltPoster)"/>
-    <text x="48" y="158" fill="#061630" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="30" letter-spacing="-0.5">MILIN</text>
-    <text x="48" y="192" fill="#061630" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="30" letter-spacing="-0.5">STUDIO</text>
+    <text x="48" y="158" fill="#061630" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="30" letter-spacing="-0.5">STUDIO</text>
+    <text x="48" y="192" fill="#061630" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="30" letter-spacing="-0.5">MILIN</text>
     <text x="48" y="226" fill="#061630" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="30" letter-spacing="-0.5">SISTEM</text>
     <g fill="#041b40" font-family="Roboto, Arial, sans-serif" font-style="italic" font-weight="500" font-size="18" opacity="0.8">
       <text x="48" y="302">Čist HTML5</text>
@@ -114,8 +114,8 @@
 
     <!-- Right-side Swiss Poster Specs Column -->
     <g fill="#151618" font-family="Roboto, Arial, sans-serif">
-      <text x="1286" y="142" font-weight="900" font-size="34" letter-spacing="-0.8">MILIN</text>
-      <text x="1286" y="176" font-weight="900" font-size="34" letter-spacing="-0.8">STUDIO</text>
+      <text x="1286" y="142" font-weight="900" font-size="34" letter-spacing="-0.8">STUDIO</text>
+      <text x="1286" y="176" font-weight="900" font-size="34" letter-spacing="-0.8">MILIN</text>
       <text x="1286" y="210" font-weight="900" font-size="34" letter-spacing="-0.8">WEB RAZVOJ</text>
 
       <g font-style="italic" font-weight="500" font-size="19" fill="#232528">

@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#171E2E">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Lux Harmonija">
+  <meta name="format-detection" content="telephone=no">
+  <title>Apartman Lux Harmonija Luksuzni Smeštaj u Zrenjaninu</title>
+  <meta name="description" content="Apartman Lux Harmonija u Zrenjaninu (Obilićeva, 1) nudi luksuzan klimatizovan smeštaj sa besplatnim WiFi internetom, terasom, vrtom i besplatnim privatnim parkingom.">
+  <link rel="icon" type="image/jpeg" href="Images/IMG_1061.jpeg">
+  <link rel="apple-touch-icon" href="Images/IMG_1061.jpeg">
+
+  <!-- Google Fonts with full Serbian Latin Extended support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#pocetna" class="brand" aria-label="Apartman Lux Harmonija Početna">
+        <span class="brand-logo-wrap">
+          <img src="Images/IMG_1061.jpeg" alt="Apartman Lux Harmonija Logo" class="brand-logo">
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Apartman Lux Harmonija</span>
+          <span class="brand-sub">Zrenjanin</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Glavna navigacija">
+        <a href="#prostor" class="nav-link">Prostor</a>
+        <a href="#iskustvo" class="nav-link">O nama</a>
+        <a href="#sadrzaji" class="nav-link">Sadržaji</a>
+        <a href="#galerija" class="nav-link">Galerija</a>
+        <a href="#kucni-red" class="nav-link">Kućni red</a>
+        <a href="#lokacija" class="nav-link">Lokacija</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://www.booking.com/hotel/rs/apartman-lux-harmonija.sr.html?chal_t=1796953021767&force_referer=https%3A%2F%2Fwww.google.com%2F"
+           target="_blank" rel="noopener noreferrer"
+           class="header-book-btn">
+          Rezerviši
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Otvori meni" aria-expanded="false" aria-controls="navDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== SLIDE-OUT NAVIGATION DRAWER ==================== -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-label="Mobilna navigacija" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-logo-wrap">
+        <img src="Images/IMG_1061.jpeg" alt="Apartman Lux Harmonija" class="drawer-logo">
+      </div>
+      <button class="drawer-close" id="drawerClose" aria-label="Zatvori meni">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <ul class="drawer-links">
+      <li><a href="#pocetna" class="drawer-link">Početna</a></li>
+      <li><a href="#prostor" class="drawer-link">Prostor apartmana</a></li>
+      <li><a href="#iskustvo" class="drawer-link">Luksuzno iskustvo</a></li>
+      <li><a href="#sadrzaji" class="drawer-link">Sadržaji i oprema</a></li>
+      <li><a href="#galerija" class="drawer-link">Galerija</a></li>
+      <li><a href="#kucni-red" class="drawer-link">Kućni red</a></li>
+      <li><a href="#lokacija" class="drawer-link">Lokacija</a></li>
+    </ul>
+
+    <div class="drawer-footer">
+      <p class="drawer-address">Obilićeva, 23000 Zrenjanin, Srbija</p>
+      <p class="drawer-hours">Prijava: 13:30 – 18:00 &nbsp;|&nbsp; Odjava: 08:00 – 11:00</p>
+      <a href="https://www.booking.com/hotel/rs/apartman-lux-harmonija.sr.html?chal_t=1796953021767&force_referer=https%3A%2F%2Fwww.google.com%2F"
+         target="_blank" rel="noopener noreferrer"
+         class="btn btn-gold btn-full">
+        Rezerviši na Booking.com
+      </a>
+    </div>
+  </aside>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero" id="pocetna">
+    <div class="hero-bg">
+      <img src="Images/IMG_0120.jpeg" alt="Miran san — Apartman Lux Harmonija">
+    </div>
+    <div class="hero-overlay"></div>
+
+    <!-- Left Vertical Rail (Inspired by reference) -->
+    <div class="hero-rail" aria-hidden="false">
+      <div class="rail-icons">
+        <a href="https://www.booking.com/hotel/rs/apartman-lux-harmonija.sr.html?chal_t=1796953021767&force_referer=https%3A%2F%2Fwww.google.com%2F"
+           target="_blank" rel="noopener noreferrer" title="Booking.com" aria-label="Rezervišite na Booking.com">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+        </a>
+        <a href="#lokacija" title="Lokacija u Zrenjaninu" aria-label="Lokacija apartmana">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+        </a>
+        <a href="#galerija" title="Galerija fotografija" aria-label="Galerija fotografija">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+            <polyline points="21 15 16 10 5 21"></polyline>
+          </svg>
+        </a>
+      </div>
+      <span class="rail-line"></span>
+      <a href="https://www.booking.com/hotel/rs/apartman-lux-harmonija.sr.html?chal_t=1796953021767&force_referer=https%3A%2F%2Fwww.google.com%2F"
+         target="_blank" rel="noopener noreferrer"
+         class="rail-cta">Rezerviši odmah</a>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span>Zrenjanin &bull; Obilićeva</span>
+      </div>
+      <h1 class="hero-title">
+        Uživajte u<br>savršenom boravku
+      </h1>
+      <p class="hero-subtitle">
+        Apartman Lux Harmonija je pravi izbor za goste koji traže spoj šarma, mira i vrhunskog komfora sa pogledom na grad, terasom, vrtom i besplatnim privatnim parkingom.
+      </p>
+      <div class="hero-actions">
+        <a href="https://www.booking.com/hotel/rs/apartman-lux-harmonija.sr.html?chal_t=1796953021767&force_referer=https%3A%2F%2Fwww.google.com%2F"
+           target="_blank" rel="noopener noreferrer"
+           class="btn btn-gold">
+          Rezervišite smeštaj
+        </a>
+        <a href="#prostor" class="btn btn-outline-light">
+          Istražite apartman
+        </a>
+      </div>
+    </div>
+
+    <a href="#info-bar" class="hero-scroll" aria-label="Skroluj naniže">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ==================== 3-COLUMN INFO STRIP ==================== -->
+  <section class="info-strip" id="info-bar" aria-label="Osnovne informacije">
+    <div class="info-strip-grid">
+      <div class="info-tile info-tile--gold">
+        <div class="info-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+        </div>
+        <div class="info-body">
+          <h2 class="info-label">PRIJAVA I ODJAVA</h2>
+          <p class="info-value">Prijava: 13:30 – 18:00 &nbsp;|&nbsp; Odjava: 08:00 – 11:00</p>
+        </div>
+      </div>
+
+      <a href="#lokacija" class="info-tile info-tile--navy">
+        <div class="info-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+          </svg>
+        </div>
+        <div class="info-body">
+          <h2 class="info-label">NAŠA LOKACIJA</h2>
+          <p class="info-value">Obilićeva, 23000 Zrenjanin, Srbija</p>
+        </div>
+      </a>
+
+      <a href="https://www.booking.com/hotel/rs/apartman-lux-harmonija.sr.html?chal_t=1796953021767&force_referer=https%3A%2F%2Fwww.google.com%2F"
+         target="_blank" rel="noopener noreferrer"
+         class="info-tile info-tile--deep">
+        <div class="info-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </div>
+        <div class="info-body">
+          <h2 class="info-label">ONLINE REZERVACIJA</h2>
+          <p class="info-value">Proverite raspoloživost na Booking.com &rarr;</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ==================== ROOMS / SPACES SHOWCASE ==================== -->
+  <section class="spaces-section" id="prostor">
+    <div class="spaces-bg">
+      <img src="Images/483130137.jpg" alt="" aria-hidden="true">
+    </div>
+    <div class="spaces-overlay"></div>
+
+    <div class="container spaces-container">
+      <div class="section-heading section-heading--center reveal">
+        <span class="section-kicker">Apartman sa 1 spavaćom sobom</span>
+        <h2 class="section-title">Prostor apartmana</h2>
+        <span class="gold-divider"></span>
+      </div>
+
+      <div class="spaces-grid">
+        <!-- Card 1: Bedroom -->
+        <article class="space-card reveal">
+          <div class="space-card-media">
+            <img src="Images/483130137.jpg" alt="Spavaća soba u Apartmanu Lux Harmonija">
+            <span class="space-badge">1 Spavaća soba</span>
+            <div class="space-meta">
+              <span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M2 12h20"></path>
+                  <path d="M2 16v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"></path>
+                  <path d="M6 12v-2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2"></path>
+                </svg>
+                Hotelska posteljina
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                Zvučna izolacija
+              </span>
+            </div>
+          </div>
+          <div class="space-card-body">
+            <h3 class="space-card-title">SPAVAĆA SOBA</h3>
+            <p class="space-card-text">
+              Opuštajuća, zvučno izolovana spavaća soba sa udobnim krevetom, vrhunskom posteljinom i vezenim peškirima, hipoalergenskom opremom i utičnicama blizu kreveta.
+            </p>
+            <a href="spavaca-soba.html" class="card-cta">
+              <span>Pogledaj slike</span>
+              <span class="arrow">&rsaquo;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2: Living Room -->
+        <article class="space-card reveal">
+          <div class="space-card-media">
+            <img src="Images/483130052.jpg" alt="Dnevni boravak sa terasom i Smart TV-om">
+            <span class="space-badge">Dnevni boravak</span>
+            <div class="space-meta">
+              <span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="2" y="7" width="20" height="15" rx="2" ry="2"></rect>
+                  <polyline points="17 2 12 7 7 2"></polyline>
+                </svg>
+                Smart TV &amp; Netflix
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                </svg>
+                Porodični boravak
+              </span>
+            </div>
+          </div>
+          <div class="space-card-body">
+            <h3 class="space-card-title">DNEVNI BORAVAK I TERASA</h3>
+            <p class="space-card-text">
+              Klimatizovan dnevni prostor sa raskošnim kaučem na razvlačenje, radnim stolom, flat-screen TV-om sa satelitskim, kablovskim kanalima i Netflix-om, uz izlaz na balkon i terasu.
+            </p>
+            <a href="dnevni-boravak.html" class="card-cta">
+              <span>Pogledaj slike</span>
+              <span class="arrow">&rsaquo;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3: Kitchen & Dining -->
+        <article class="space-card reveal">
+          <div class="space-card-media">
+            <img src="Images/483130146.jpg" alt="Moderna kuhinja sa trpezarijom u Apartmanu Lux Harmonija">
+            <span class="space-badge">Kompletna kuhinja</span>
+            <div class="space-meta">
+              <span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                </svg>
+                Rerna i ploča
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+                  <line x1="4" y1="10" x2="20" y2="10"></line>
+                </svg>
+                Frižider i kuvalo
+              </span>
+            </div>
+          </div>
+          <div class="space-card-body">
+            <h3 class="space-card-title">KUHINJA I TRPEZARIJA</h3>
+            <p class="space-card-text">
+              Moderna, potpuno opremljena kuhinja i čajna kuhinja sa frižiderom, rernom, pločom za kuvanje, električnim kuvalom i elegantnim prostorom za ručavanje.
+            </p>
+            <a href="kuhinja-trpezarija.html" class="card-cta">
+              <span>Pogledaj slike</span>
+              <span class="arrow">&rsaquo;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 4: Bathroom -->
+        <article class="space-card reveal">
+          <div class="space-card-media">
+            <img src="Images/483131306.jpg" alt="Moderno kupatilo sa walk-in tušem i fenom u Apartmanu Lux Harmonija">
+            <span class="space-badge">Walk-in tuš</span>
+            <div class="space-meta">
+              <span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                </svg>
+                Peškiri i papuče
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="5"></circle>
+                  <line x1="12" y1="1" x2="12" y2="3"></line>
+                  <line x1="12" y1="21" x2="12" y2="23"></line>
+                </svg>
+                Fen i pribor
+              </span>
+            </div>
+          </div>
+          <div class="space-card-body">
+            <h3 class="space-card-title">KUPATILO</h3>
+            <p class="space-card-text">
+              Elegantno kupatilo sa prostranim walk-in tušem, mekim vezenim peškirima, papučama, zidnim fenom za kosu i besplatnim toaletnim priborom.
+            </p>
+            <a href="kupatilo.html" class="card-cta">
+              <span>Pogledaj slike</span>
+              <span class="arrow">&rsaquo;</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LUXURY EXPERIENCE (STAGGERED SPLIT) ==================== -->
+  <section class="experience-section" id="iskustvo">
+    <div class="container experience-grid">
+      <!-- Staggered Portrait Photos (Matching Reference Composition) -->
+      <div class="experience-media reveal">
+        <div class="stagger-photo stagger-photo--left">
+          <img src="Images/483132088.jpg" alt="Vezeni peškiri i luksuzni detalji u kupatilu Apartmana Lux Harmonija">
+        </div>
+        <div class="stagger-photo stagger-photo--right">
+          <img src="Images/IMG_2766.jpeg" alt="Jastuci sa zlatnim monogramom Apartmana Lux Harmonija">
+        </div>
+      </div>
+
+      <!-- Editorial Text -->
+      <div class="experience-content reveal">
+        <span class="section-kicker">Harmonija stila i udobnosti</span>
+        <h2 class="section-title section-title--left">
+          Luksuzno iskustvo<br>koje ćete pamtiti
+        </h2>
+        <span class="gold-divider gold-divider--left"></span>
+
+        <p class="experience-lead">
+          Objekat <strong>Apartman Lux Harmonija</strong> u ponudi ima moderan smeštaj u Zrenjaninu sa besplatnim WiFi internetom, pogledom na grad, balkonom i terasom.
+        </p>
+        <p class="experience-desc">
+          Ovaj apartman poseduje uređen vrt i besplatan privatan parking ispred apartmana za koji nije neophodna rezervacija. Klimatizovan prostor sa sopstvenim ulazom, parketom, zvučnom izolacijom i pažljivo biranim detaljima pruža osećaj ekskluzivnog hotelskog komfora u toplini privatnog apartmana.
+        </p>
+
+        <div class="highlight-pills">
+          <span class="pill">Besplatan privatni parking</span>
+          <span class="pill">Besplatan WiFi</span>
+          <span class="pill">Terasa i balkon</span>
+          <span class="pill">Uređen vrt</span>
+          <span class="pill">Porodične sobe</span>
+          <span class="pill">Sopstveni ulaz</span>
+        </div>
+
+        <div class="experience-actions">
+          <a href="https://www.booking.com/hotel/rs/apartman-lux-harmonija.sr.html?chal_t=1796953021767&force_referer=https%3A%2F%2Fwww.google.com%2F"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-outline-gold">
+            Rezervišite sada &rsaquo;
+          </a>
+          <a href="#galerija" class="btn btn-ghost-light">
+            Pogledajte galeriju &rsaquo;
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== AMENITIES / SADRŽAJI ==================== -->
+  <section class="amenities-section" id="sadrzaji">
+    <div class="container">
+      <div class="section-heading section-heading--center reveal">
+        <span class="section-kicker">Odlično za vaš boravak</span>
+        <h2 class="section-title">Sadržaji Apartmana</h2>
+        <span class="gold-divider"></span>
+      </div>
+
+      <div class="amenities-grid">
+        <!-- Parking & Internet -->
+        <div class="amenity-card reveal">
+          <div class="amenity-header">
+            <span class="amenity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                <line x1="12" y1="20" x2="12.01" y2="20"></line>
+              </svg>
+            </span>
+            <h3>Parking i Internet</h3>
+          </div>
+          <ul class="amenity-list">
+            <li>Besplatan privatan parking ispred apartmana (bez rezervacije)</li>
+            <li>Besplatan bežični WiFi u čitavom objektu</li>
+            <li>Sopstveni ulaz u smeštajnu jedinicu</li>
+            <li>Terasa, balkon, vrt i pogled na grad</li>
+          </ul>
+        </div>
+
+        <!-- Kuhinja -->
+        <div class="amenity-card reveal">
+          <div class="amenity-header">
+            <span class="amenity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+                <path d="M7 2v20"></path>
+                <path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path>
+              </svg>
+            </span>
+            <h3>Kuhinja i Trpezarija</h3>
+          </div>
+          <ul class="amenity-list">
+            <li>Kompletna kuhinja i čajna kuhinja</li>
+            <li>Sto za ručavanje i prostor za trpezariju</li>
+            <li>Ploča za kuvanje i pećnica (rerna)</li>
+            <li>Frižider i električno kuvalo</li>
+          </ul>
+        </div>
+
+        <!-- Kupatilo -->
+        <div class="amenity-card reveal">
+          <div class="amenity-header">
+            <span class="amenity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+              </svg>
+            </span>
+            <h3>Kupatilo</h3>
+          </div>
+          <ul class="amenity-list">
+            <li>Moderan walk-in tuš i toalet</li>
+            <li>Vezeni peškiri, papuče i toalet papir</li>
+            <li>Besplatan toaletni pribor</li>
+            <li>Zidni fen za kosu</li>
+          </ul>
+        </div>
+
+        <!-- Dnevni boravak & Mediji -->
+        <div class="amenity-card reveal">
+          <div class="amenity-header">
+            <span class="amenity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+                <rect x="2" y="4" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="18" x2="12" y2="21"></line>
+              </svg>
+            </span>
+            <h3>Dnevni Boravak i Mediji</h3>
+          </div>
+          <ul class="amenity-list">
+            <li>Flat-screen TV sa kablovskim i satelitskim kanalima</li>
+            <li>Usluga strimovanja (Netflix)</li>
+            <li>Udoban kauč na razvlačenje i prostor za sedenje</li>
+            <li>Radni sto pogodan za poslovne goste</li>
+          </ul>
+        </div>
+
+        <!-- Spavaća soba & Komfor -->
+        <div class="amenity-card reveal">
+          <div class="amenity-header">
+            <span class="amenity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5"></path>
+                <path d="M2 12l10 5 10-5"></path>
+              </svg>
+            </span>
+            <h3>Komfor u Jedinici</h3>
+          </div>
+          <ul class="amenity-list">
+            <li>Klima-uređaj i grejanje tokom cele godine</li>
+            <li>Drveni pod / parket i pod od pločica/mermera</li>
+            <li>Zvučna izolacija i hipoalergensko okruženje</li>
+            <li>Posteljina, pegla, vešalica i utičnica blizu kreveta</li>
+          </ul>
+        </div>
+
+        <!-- Porodični boravak -->
+        <div class="amenity-card reveal">
+          <div class="amenity-header">
+            <span class="amenity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </span>
+            <h3>Posebne Pogodnosti</h3>
+          </div>
+          <ul class="amenity-list">
+            <li>Porodične sobe deca svih uzrasta su dobrodošla</li>
+            <li>1 odvojena spavaća soba za potpun mir</li>
+            <li>Otvorenost za posebne zahteve gostiju</li>
+            <li>Mirna lokacija u ulici Obilićeva, Zrenjanin</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GALLERY / GALERIJA ==================== -->
+  <section class="gallery-section" id="galerija">
+    <div class="container">
+      <div class="section-heading section-heading--center reveal">
+        <span class="section-kicker">Zavirite u naš prostor</span>
+        <h2 class="section-title">Galerija Fotografija</h2>
+        <span class="gold-divider"></span>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <figure class="gallery-item gallery-item--wide reveal" data-category="enterijer">
+          <img src="Images/483130052.jpg" alt="Dnevni boravak sa zlatnim trosedom i Smart TV-om">
+          <figcaption>Dnevni boravak</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="enterijer">
+          <img src="Images/483130137.jpg" alt="Spavaća soba sa brendiranom posteljinom">
+          <figcaption>Spavaća soba</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="kuhinja-kupatilo">
+          <img src="Images/483130146.jpg" alt="Moderna kuhinja i šank sa LED rasvetom">
+          <figcaption>Kuhinja i trpezarija</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="kuhinja-kupatilo">
+          <img src="Images/483131306.jpg" alt="Kupatilo sa ogledalom i zidnim fenom">
+          <figcaption>Kupatilo</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="kuhinja-kupatilo">
+          <img src="Images/483131427.jpg" alt="Walk-in tuš sa mermernim i drvenim pločicama">
+          <figcaption>Walk-in tuš</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="detalji">
+          <img src="Images/483132088.jpg" alt="Monogramirani peškiri i luksuzni sapun">
+          <figcaption>Monogramirani peškiri</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="detalji">
+          <img src="Images/IMG_4155.jpeg" alt="Kafa dobrodošlice i čokoladice Apartman Lux Harmonija">
+          <figcaption>Dobrodošlica uz kafu</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="detalji">
+          <img src="Images/IMG_0335.jpeg" alt="Šoljica za čaj i brendirana čokoladica na stočiću">
+          <figcaption>Harmonija detalja</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="detalji">
+          <img src="Images/IMG_2766.jpeg" alt="Pamučna posteljina sa zlatnim vezom">
+          <figcaption>Vezena posteljina</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="enterijer">
+          <img src="Images/IMG_5638.jpeg" alt="Zlatni česterfild trosed i tamna fotelja">
+          <figcaption>Prostor za opuštanje</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="enterijer">
+          <img src="Images/3DDAB80C-708C-4988-83AC-37CFC2D79FB1.jpeg" alt="Detalj zlatne sofe na parketu">
+          <figcaption>Elegancija enterijera</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="enterijer">
+          <img src="Images/IMG_3539.jpeg" alt="Udoban kutak u dnevnom boravku">
+          <figcaption>Udobnost i toplina</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="kuhinja-kupatilo">
+          <img src="Images/IMG_4939.jpeg" alt="Mat crna kuhinjska sudopera i detalji">
+          <figcaption>Kuhinjski detalji</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="detalji">
+          <img src="Images/IMG_3929.jpeg" alt="Vinske čaše i topla ambijentalna rasveta">
+          <figcaption>Večernji ambijent</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="detalji">
+          <img src="Images/IMG_1634.jpeg" alt="Časopis i refleksija enterijera na stolu">
+          <figcaption>Stilski akcenti</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="detalji">
+          <img src="Images/IMG_8211.jpeg" alt="Moderan stočić u dnevnoj sobi">
+          <figcaption>Moderan dizajn</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="detalji">
+          <img src="Images/IMG_5312.jpeg" alt="Dekorativni detalji u kupatilu">
+          <figcaption>Kupatilski detalji</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="enterijer">
+          <img src="Images/IMG_0120.jpeg" alt="Udobni jastuci i posteljina">
+          <figcaption>Miran san</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="detalji">
+          <img src="Images/IMG_2932.jpeg" alt="Porcelanske šolje sa zlatnim detaljima">
+          <figcaption>Pažnja prema detaljima</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="eksterijer">
+          <img src="Images/484751017.jpg" alt="Moderna zgrada sa ograđenim privatnim parkingom">
+          <figcaption>Zgrada i privatni parking</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" data-category="eksterijer">
+          <img src="Images/484408406.jpg" alt="Osvetljeni privatni ulaz sa interfonom noću">
+          <figcaption>Siguran ulaz noću</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== HOUSE RULES / KUĆNI RED ==================== -->
+  <section class="rules-section" id="kucni-red">
+    <div class="container">
+      <div class="section-heading section-heading--center reveal">
+        <span class="section-kicker">Važne informacije za goste</span>
+        <h2 class="section-title">Kućni Red</h2>
+        <span class="gold-divider"></span>
+        <p class="section-subtitle">
+          Objekat Apartman Lux Harmonija je otvoren za posebne zahteve slobodno ih dodajte prilikom rezervacije.
+        </p>
+      </div>
+
+      <div class="rules-grid">
+        <div class="rule-item reveal">
+          <div class="rule-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+          </div>
+          <div class="rule-body">
+            <h3>Prijavljivanje</h3>
+            <p><strong>Od 13:30 do 18:00</strong></p>
+            <p class="rule-note">Potrebno je da unapred obavestite objekat o vremenu vašeg dolaska.</p>
+          </div>
+        </div>
+
+        <div class="rule-item reveal">
+          <div class="rule-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+              <polyline points="16 17 21 12 16 7"></polyline>
+              <line x1="21" y1="12" x2="9" y2="12"></line>
+            </svg>
+          </div>
+          <div class="rule-body">
+            <h3>Odjavljivanje</h3>
+            <p><strong>Od 08:00 do 11:00</strong></p>
+            <p class="rule-note">Jednostavna i brza odjava uz pregled smeštajnog objekta.</p>
+          </div>
+        </div>
+
+        <div class="rule-item reveal">
+          <div class="rule-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <div class="rule-body">
+            <h3>Povratni depozit za slučaj štete</h3>
+            <p><strong>&euro; 50 po dolasku</strong> (približno RSD 5.885)</p>
+            <p class="rule-note">Naplaćuje se u gotovini po dolasku i u celosti se refundira u gotovini prilikom odjavljivanja, nakon pregleda apartmana.</p>
+          </div>
+        </div>
+
+        <div class="rule-item reveal">
+          <div class="rule-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+              <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+              <circle cx="12" cy="12" r="2"></circle>
+              <path d="M6 12h.01M18 12h.01"></path>
+            </svg>
+          </div>
+          <div class="rule-body">
+            <h3>Plaćanje i otkazivanje</h3>
+            <p><strong>Samo gotovina</strong></p>
+            <p class="rule-note">Pravila otkazivanja i plaćanja unapred zavise od izabrane opcije <a href="https://www.booking.com/hotel/rs/apartman-lux-harmonija.sr.html?chal_t=1796953021767&force_referer=https%3A%2F%2Fwww.google.com%2F#availability_target" target="_blank" rel="noopener noreferrer" class="inline-gold-link">unesite datume boravka na Booking.com</a> za tačne uslove.</p>
+          </div>
+        </div>
+
+        <div class="rule-item reveal">
+          <div class="rule-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+          <div class="rule-body">
+            <h3>Deca, kreveti i uzrast</h3>
+            <p><strong>Deca bilo kog uzrasta su dobrodošla</strong></p>
+            <p class="rule-note">Bez starosnog ograničenja za prijavljivanje. Kreveci i dodatni kreveti nisu dostupni u ovom objektu.</p>
+          </div>
+        </div>
+
+        <div class="rule-item reveal">
+          <div class="rule-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line>
+            </svg>
+          </div>
+          <div class="rule-body">
+            <h3>Mir i kućni red</h3>
+            <p><strong>Pušenje, zabave i kućni ljubimci nisu dozvoljeni</strong></p>
+            <p class="rule-note">U objektu nije moguće organizovanje zabava, događaja, momačkih i devojačkih večeri.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LOCATION & BOOKING CTA ==================== -->
+  <section class="location-section" id="lokacija">
+    <div class="container location-grid">
+      <div class="location-info reveal">
+        <span class="section-kicker">Gde se nalazimo</span>
+        <h2 class="section-title section-title--left">Obilićeva, Zrenjanin</h2>
+        <span class="gold-divider gold-divider--left"></span>
+        <p class="location-desc">
+          Smešten u mirnoj i pristupačnoj ulici <strong>Obilićeva, 23000 Zrenjanin, Srbija</strong>, Apartman Lux Harmonija omogućava lak pristup centru grada, restoranima i šetalištu, uz sigurnost ograđenog privatnog parkinga.
+        </p>
+
+        <div class="location-details">
+          <div class="loc-row">
+            <span class="loc-label">Adresa</span>
+            <span class="loc-val">Obilićeva, 23000 Zrenjanin, Srbija</span>
+          </div>
+          <div class="loc-row">
+            <span class="loc-label">Prijava / Odjava</span>
+            <span class="loc-val">13:30 – 18:00 &nbsp;/&nbsp; 08:00 – 11:00</span>
+          </div>
+          <div class="loc-row">
+            <span class="loc-label">Parking</span>
+            <span class="loc-val">Besplatan privatni parking ispred apartmana</span>
+          </div>
+        </div>
+
+        <div class="location-actions">
+          <a href="https://www.booking.com/hotel/rs/apartman-lux-harmonija.sr.html?chal_t=1796953021767&force_referer=https%3A%2F%2Fwww.google.com%2F"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-gold">
+            Rezerviši na Booking.com
+          </a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Obili%C4%87eva%2C+23000+Zrenjanin%2C+Srbija"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-outline-gold">
+            Otvori u Google Mapama &rsaquo;
+          </a>
+        </div>
+      </div>
+
+      <div class="location-visual reveal">
+        <div class="location-card">
+          <img src="Images/484751017.jpg" alt="Apartman Lux Harmonija Obilićeva 1, Zrenjanin">
+          <div class="location-card-badge">
+            <span class="mini-logo-wrap">
+              <img src="Images/IMG_1061.jpeg" alt="Logo" class="mini-logo">
+            </span>
+            <div>
+              <strong>Apartman Lux Harmonija</strong>
+              <span>Obilićeva, 23000 Zrenjanin</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="currentYear">2026</span> <strong>Apartman Lux Harmonija</strong> &mdash; Obilićeva 1, 23000 Zrenjanin, Srbija
+      </p>
+      <p class="footer-credit">
+        Created by <a href="https://milin-studio.netlify.app/" target="_blank" rel="noopener noreferrer" class="footer-credit-link">STUDIOMILIN</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pregled fotografije" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Zatvori pregled">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Prethodna fotografija">&lsaquo;</button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImg">
+      <figcaption class="lightbox-caption">
+        <span id="lightboxCaptionText"></span>
+        <span id="lightboxCounter" class="lightbox-counter"></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Sledeća fotografija">&rsaquo;</button>
+  </div>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Nazad na vrh">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

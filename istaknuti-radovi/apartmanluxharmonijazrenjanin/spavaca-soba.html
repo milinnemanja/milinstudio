@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#171E2E">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Lux Harmonija">
+  <meta name="format-detection" content="telephone=no">
+  <title>Spavaća soba — Apartman Lux Harmonija</title>
+  <meta name="description" content="Fotografije spavaće sobe u Apartmanu Lux Harmonija u Zrenjaninu — mirna, zvučno izolovana soba sa hotelskom posteljinom i vezenim peškirima.">
+  <link rel="icon" type="image/jpeg" href="Images/IMG_1061.jpeg">
+  <link rel="apple-touch-icon" href="Images/IMG_1061.jpeg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header scrolled" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Apartman Lux Harmonija — Početna">
+        <span class="brand-logo-wrap">
+          <img src="Images/IMG_1061.jpeg" alt="Apartman Lux Harmonija Logo" class="brand-logo">
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Apartman Lux Harmonija</span>
+          <span class="brand-sub">Zrenjanin</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <a href="index.html#prostor" class="header-back-btn">
+          &larr; Nazad na početnu
+        </a>
+        <a href="https://www.booking.com/hotel/rs/apartman-lux-harmonija.sr.html?chal_t=1796953021767&force_referer=https%3A%2F%2Fwww.google.com%2F"
+           target="_blank" rel="noopener noreferrer"
+           class="header-book-btn">
+          Rezerviši
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Otvori meni" aria-expanded="false" aria-controls="navDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MOBILE HAMBURGER DRAWER ==================== -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-label="Mobilna navigacija" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-logo-wrap">
+        <img src="Images/IMG_1061.jpeg" alt="Apartman Lux Harmonija" class="drawer-logo">
+      </div>
+      <button class="drawer-close" id="drawerClose" aria-label="Zatvori meni">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <ul class="drawer-links">
+      <li><a href="index.html" class="drawer-link">&larr; Nazad na početnu</a></li>
+      <li><a href="spavaca-soba.html" class="drawer-link active">Spavaća soba</a></li>
+      <li><a href="dnevni-boravak.html" class="drawer-link">Dnevni boravak i terasa</a></li>
+      <li><a href="kuhinja-trpezarija.html" class="drawer-link">Kuhinja i trpezarija</a></li>
+      <li><a href="kupatilo.html" class="drawer-link">Kupatilo</a></li>
+    </ul>
+
+    <div class="drawer-footer">
+      <p class="drawer-address">Obilićeva, 23000 Zrenjanin, Srbija</p>
+      <p class="drawer-hours">Prijava: 13:30 – 18:00 &nbsp;|&nbsp; Odjava: 08:00 – 11:00</p>
+      <a href="https://www.booking.com/hotel/rs/apartman-lux-harmonija.sr.html?chal_t=1796953021767&force_referer=https%3A%2F%2Fwww.google.com%2F"
+         target="_blank" rel="noopener noreferrer"
+         class="btn btn-gold btn-full">
+        Rezerviši na Booking.com
+      </a>
+    </div>
+  </aside>
+
+  <!-- ==================== ROOM HERO ==================== -->
+  <section class="room-hero">
+    <div class="room-hero-bg">
+      <img src="Images/483130137.jpg" alt="" aria-hidden="true">
+    </div>
+    <div class="room-hero-overlay"></div>
+
+    <div class="container room-hero-content">
+      <div>
+        <span class="section-kicker">Prostor apartmana &bull; 3 fotografije</span>
+        <h1 class="room-hero-title">Spavaća Soba</h1>
+        <span class="gold-divider gold-divider--left"></span>
+        <p class="room-hero-desc">
+          Opuštajuća, zvučno izolovana spavaća soba sa udobnim bračnim krevetom, vrhunskom pamučnom posteljinom, vezenim peškirima, hipoalergenskim materijalima i utičnicama blizu kreveta.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ROOM SWITCHER ==================== -->
+  <nav class="room-switcher-bar" aria-label="Ostale prostorije apartmana">
+    <div class="container room-switcher">
+      <a href="spavaca-soba.html" class="room-tab active" aria-current="page">Spavaća soba</a>
+      <a href="dnevni-boravak.html" class="room-tab">Dnevni boravak i terasa</a>
+      <a href="kuhinja-trpezarija.html" class="room-tab">Kuhinja i trpezarija</a>
+      <a href="kupatilo.html" class="room-tab">Kupatilo</a>
+    </div>
+  </nav>
+
+  <!-- ==================== ROOM GALLERY ==================== -->
+  <main class="room-gallery-section">
+    <div class="container">
+      <div class="room-gallery-grid" id="galleryGrid">
+        <figure class="gallery-item reveal">
+          <img src="Images/483130137.jpg" alt="Spavaća soba sa brendiranom posteljinom i vezenim peškirima">
+          <figcaption>Bračni krevet i hotelska posteljina</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal">
+          <img src="Images/IMG_2766.jpeg" alt="Pamučna posteljina sa zlatnim vezom Apartman Lux Harmonija">
+          <figcaption>Jastuci sa zlatnim vezom</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal">
+          <img src="Images/IMG_0120.jpeg" alt="Udobni jastuci, posteljina i tapacirano uzglavlje kreveta">
+          <figcaption>Detalji za miran san</figcaption>
+        </figure>
+      </div>
+
+      <div class="room-bottom-actions">
+        <a href="index.html" class="back-home-btn">
+          <span aria-hidden="true">&larr;</span>
+          <span>Nazad na početnu</span>
+        </a>
+        <a href="https://www.booking.com/hotel/rs/apartman-lux-harmonija.sr.html?chal_t=1796953021767&force_referer=https%3A%2F%2Fwww.google.com%2F#availability_target"
+           target="_blank" rel="noopener noreferrer"
+           class="btn btn-gold">
+          Rezervišite na Booking.com
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="currentYear">2026</span> <strong>Apartman Lux Harmonija</strong> &mdash; Obilićeva, 23000 Zrenjanin, Srbija
+      </p>
+      <p class="footer-credit">
+        Created by <a href="https://milin-studio.netlify.app/" target="_blank" rel="noopener noreferrer" class="footer-credit-link">STUDIOMILIN</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pregled fotografije" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Zatvori pregled">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Prethodna fotografija">&lsaquo;</button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImg">
+      <figcaption class="lightbox-caption">
+        <span id="lightboxCaptionText"></span>
+        <span id="lightboxCounter" class="lightbox-counter"></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Sledeća fotografija">&rsaquo;</button>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Nazad na vrh">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
